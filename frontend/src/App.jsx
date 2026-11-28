@@ -25,6 +25,8 @@ const TRAVEL_TYPES = [
   { label: "Business", icon: "💼", desc: "Short business & leisure trips" },
 ];
 
+const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:5000").replace(/\/+$/, "");
+
 function App() {
   // Default values all 0 / empty
   const [budget, setBudget] = useState(0);
@@ -50,8 +52,6 @@ function App() {
 
   const searchBoxRef = useRef(null);
   const resultsRef = useRef(null);
-
-  const API_URL = "http://127.0.0.1:5000";
 
   // Close dropdown on outside click
   useEffect(() => {
