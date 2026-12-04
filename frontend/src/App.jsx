@@ -639,7 +639,6 @@ function App() {
                     <div className="mmt-modal-tab-content">
                       <div className="mmt-tab-header">
                         <h3 className="mmt-tab-title">🏨 Recommended Hotels & Accommodations</h3>
-                        <span className="mmt-api-badge">Gemini Hotel Discovery</span>
                       </div>
                       <div className="mmt-cards-list-modal">
                         {(detailsData?.hotels || []).map((hotel, hIdx) => (
@@ -670,7 +669,6 @@ function App() {
                     <div className="mmt-modal-tab-content">
                       <div className="mmt-tab-header">
                         <h3 className="mmt-tab-title">🍽️ Recommended Dining & Cafes</h3>
-                        <span className="mmt-api-badge">Gemini Restaurant Discovery</span>
                       </div>
                       <div className="mmt-cards-list-modal">
                         {(detailsData?.restaurants || []).map((rest, rIdx) => (
@@ -702,7 +700,6 @@ function App() {
                     <div className="mmt-modal-tab-content">
                       <div className="mmt-tab-header">
                         <h3 className="mmt-tab-title">📍 Top Tourist Places & Landmarks</h3>
-                        <span className="mmt-api-badge">Gemini Attractions Discovery</span>
                       </div>
                       <div className="mmt-cards-list-modal">
                         {(detailsData?.attractions || []).map((att, aIdx) => (
